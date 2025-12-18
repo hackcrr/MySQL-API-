@@ -10,8 +10,8 @@ COPY requirements.txt .
 # 安装Python依赖
 RUN pip install --no-cache-dir -r requirements.txt
 
-# 复制应用代码
-COPY app.py .
+# 复制整个应用代码（包含 app.py、ai_router.py、ai_schema.py 等）
+COPY . .
 
 # 创建必要的目录
 RUN mkdir -p logs backups exports
