@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+api.venv/
+backups/
+exports/
+logs/
+
+api.env
+.env
+
+.DS_Store
+
+
